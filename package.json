@@ -1,6 +1,6 @@
 {
   "name": "hack_app",
-  "version": "0.0.20261227142001",
+  "version": "0.0.20261228173729",
   "exports": {
     "node": {
       "import": "./node.mjs",
